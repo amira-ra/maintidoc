@@ -3,8 +3,11 @@
 **Module** : IA générative multimodale – EMSI 2026 – **Enseignante** : Pr. Mariam Cherrabi
 
 ## Équipe
-Travail individuel : **Amira RMAILI**.
 
+Travail en binôme :
+
+Amira RMAILI
+Sanaa Kastass
 ## Objectif du projet
 MaintiDoc est un assistant documentaire multimodal et agentique pour la maintenance : à partir d'une question et d'une photo, il retrouve dans un corpus autorisé les passages et figures pertinents, consulte l'historique des interventions via un outil MCP, répond avec des sources vérifiées et prépare un ticket créé seulement après approbation humaine. Il ne pilote aucune machine et ne garantit aucun diagnostic.
 
